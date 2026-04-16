@@ -1,0 +1,621 @@
+[
+  {
+    "name": "Choco Reddies",
+    "category": "Fusion",
+    "flavour": "Chocolate",
+    "price": { "half": 450, "full": 850 }
+  },
+  {
+    "name": "Irish Coffee Cake",
+    "category": "Fusion",
+    "flavour": "Classic",
+    "price": { "half": 450, "full": 800 }
+  },
+  {
+    "name": "Redbee",
+    "category": "Fusion",
+    "flavour": "Berry",
+    "price": { "half": 450, "full": 800 }
+  },
+  {
+    "name": "Redcho",
+    "category": "Fusion",
+    "flavour": "Berry",
+    "price": { "half": 450, "full": 800 }
+  },
+  {
+    "name": "Chocolate Butterscotch",
+    "category": "Fusion",
+    "flavour": "Chocolate",
+    "price": { "half": 450, "full": 850 }
+  },
+  {
+    "name": "Chocochip",
+    "category": "Fusion",
+    "flavour": "Chocolate",
+    "price": { "half": 450, "full": 800 }
+  },
+  {
+    "name": "Choco Nut",
+    "category": "Fusion",
+    "flavour": "Nut",
+    "price": { "half": 450, "full": 850 }
+  },
+  {
+    "name": "Chocolate Caramel",
+    "category": "Fusion",
+    "flavour": "Chocolate",
+    "price": { "half": 450, "full": 850 }
+  },
+  {
+    "name": "Mango Delight",
+    "category": "Fusion",
+    "flavour": "Fruit",
+    "price": { "half": 450, "full": 800 }
+  },
+  {
+    "name": "Strawberry Delight",
+    "category": "Fusion",
+    "flavour": "Berry",
+    "price": { "half": 450, "full": 800 }
+  },
+  {
+    "name": "Pistachio",
+    "category": "Fusion",
+    "flavour": "Nut",
+    "price": { "half": 450, "full": 800 }
+  },
+  {
+    "name": "Pineapple Vancho",
+    "category": "Fusion",
+    "flavour": "Fruit",
+    "price": { "half": 450, "full": 800 }
+  },
+  {
+    "name": "Mango",
+    "category": "Fusion",
+    "flavour": "Fruit",
+    "price": { "half": 400, "full": 700 }
+  },
+  {
+    "name": "Strawberry",
+    "category": "Fusion",
+    "flavour": "Berry",
+    "price": { "half": 400, "full": 700 }
+  },
+  {
+    "name": "Blueberry",
+    "category": "Fusion",
+    "flavour": "Berry",
+    "price": { "half": 400, "full": 700 }
+  },
+  {
+    "name": "Pineapple",
+    "category": "Fusion",
+    "flavour": "Fruit",
+    "price": { "half": 400, "full": 700 }
+  },
+  {
+    "name": "Fresh Fruit Cake",
+    "category": "Fusion",
+    "flavour": "Fruit",
+    "price": { "half": 700, "full": 1100 }
+  },
+  {
+    "name": "Kiwi Cake",
+    "category": "Fusion",
+    "flavour": "Fruit",
+    "price": { "half": 400, "full": 700 }
+  },
+  {
+    "name": "Mixed Fruit Cake",
+    "category": "Fusion",
+    "flavour": "Fruit",
+    "price": { "half": 550, "full": 1100 }
+  },
+
+  {
+    "name": "Choco Almond",
+    "category": "Special",
+    "flavour": "Chocolate",
+    "price": { "half": 450, "full": 900 }
+  },
+  {
+    "name": "Choco Delight",
+    "category": "Special",
+    "flavour": "Chocolate",
+    "price": { "half": 450, "full": 800 }
+  },
+  {
+    "name": "Fruit & Nut Cake",
+    "category": "Special",
+    "flavour": "Nut",
+    "price": { "full": 1200 }
+  },
+  {
+    "name": "Dates Cake",
+    "category": "Special",
+    "flavour": "Nut",
+    "price": { "full": 900 }
+  },
+  {
+    "name": "Chess Cake",
+    "category": "Special",
+    "flavour": "Classic",
+    "price": { "half": 400, "full": 700 }
+  },
+  {
+    "name": "Truffle Silky Cake",
+    "category": "Special",
+    "flavour": "Chocolate",
+    "price": { "half": 450, "full": 850 }
+  },
+  {
+    "name": "Mousse Cake",
+    "category": "Special",
+    "flavour": "Chocolate",
+    "price": { "full": 1000 }
+  },
+  {
+    "name": "Oreo Cake",
+    "category": "Special",
+    "flavour": "Chocolate",
+    "price": { "half": 450, "full": 800 }
+  },
+  {
+    "name": "Purple Velvet",
+    "category": "Special",
+    "flavour": "Berry",
+    "price": { "half": 500, "full": 900 }
+  },
+  {
+    "name": "Milky Vancho Cake",
+    "category": "Special",
+    "flavour": "Classic",
+    "price": { "half": 450, "full": 800 }
+  },
+  {
+    "name": "Mirror Glaze Cake",
+    "category": "Special",
+    "flavour": "Chocolate",
+    "price": { "full": 900 }
+  },
+
+  {
+    "name": "Pista Nut",
+    "category": "Classic",
+    "flavour": "Nut",
+    "price": { "half": 450, "full": 900 }
+  },
+  {
+    "name": "Red Velvet",
+    "category": "Classic",
+    "flavour": "Berry",
+    "price": { "half": 500, "full": 900 }
+  },
+  {
+    "name": "Vanilla Cake",
+    "category": "Classic",
+    "flavour": "Classic",
+    "price": { "half": 400, "full": 750 }
+  },
+  {
+    "name": "White Forest",
+    "category": "Classic",
+    "flavour": "Chocolate",
+    "price": { "half": 380, "full": 600 }
+  },
+  {
+    "name": "White Truffle",
+    "category": "Classic",
+    "flavour": "Chocolate",
+    "price": { "half": 400, "full": 750 }
+  },
+  {
+    "name": "White Vancho",
+    "category": "Classic",
+    "flavour": "Classic",
+    "price": { "half": 400, "full": 750 }
+  },
+  {
+    "name": "Barbie Cake",
+    "category": "Classic",
+    "flavour": "Special",
+    "price": { "full": 1500 }
+  },
+  {
+    "name": "Black Forest",
+    "category": "Classic",
+    "flavour": "Chocolate",
+    "price": { "half": 350, "full": 600 }
+  },
+  {
+    "name": "Butterscotch",
+    "category": "Classic",
+    "flavour": "Classic",
+    "price": { "half": 450, "full": 800 }
+  },
+  {
+    "name": "Caramel",
+    "category": "Classic",
+    "flavour": "Classic",
+    "price": { "half": 450, "full": 800 }
+  },
+  {
+    "name": "Choco Bubbles",
+    "category": "Classic",
+    "flavour": "Chocolate",
+    "price": { "half": 500, "full": 900 }
+  },
+  {
+    "name": "Chocolate Truffle",
+    "category": "Classic",
+    "flavour": "Chocolate",
+    "price": { "half": 400, "full": 750 }
+  },
+  {
+    "name": "German Forest",
+    "category": "Classic",
+    "flavour": "Chocolate",
+    "price": { "half": 450, "full": 800 }
+  },
+  {
+    "name": "Nutty Bubble",
+    "category": "Classic",
+    "flavour": "Nut",
+    "price": { "half": 500, "full": 900 }
+  },
+  {
+    "name": "Dark Vancho",
+    "category": "Classic",
+    "flavour": "Classic",
+    "price": { "half": 400, "full": 750 }
+  },
+
+  {
+    "name": "Choco Truffle Pastry",
+    "category": "Pastry",
+    "flavour": "Chocolate",
+    "price": { "piece": 90 }
+  },
+  {
+    "name": "Milky Special Pastry",
+    "category": "Pastry",
+    "flavour": "Classic",
+    "price": { "piece": 90 }
+  },
+  {
+    "name": "Redcho Pastry",
+    "category": "Pastry",
+    "flavour": "Berry",
+    "price": { "piece": 90 }
+  },
+  {
+    "name": "Choco Reddies Pastry",
+    "category": "Pastry",
+    "flavour": "Chocolate",
+    "price": { "piece": 90 }
+  },
+  {
+    "name": "Red Velvet Pastry",
+    "category": "Pastry",
+    "flavour": "Berry",
+    "price": { "piece": 100 }
+  },
+  {
+    "name": "White Vancho Pastry",
+    "category": "Pastry",
+    "flavour": "Classic",
+    "price": { "piece": 90 }
+  },
+  {
+    "name": "Cheese Pastry",
+    "category": "Pastry",
+    "flavour": "Classic",
+    "price": { "piece": 120 }
+  },
+  {
+    "name": "Full Chocolate Pastry",
+    "category": "Pastry",
+    "flavour": "Chocolate",
+    "price": { "piece": 100 }
+  },
+  {
+    "name": "Pralain Red Pastry",
+    "category": "Pastry",
+    "flavour": "Berry",
+    "price": { "piece": 100 }
+  },
+  {
+    "name": "DBC Pastry",
+    "category": "Pastry",
+    "flavour": "Chocolate",
+    "price": { "piece": 90 }
+  },
+  {
+    "name": "Black Forest Pastry",
+    "category": "Pastry",
+    "flavour": "Chocolate",
+    "price": { "piece": 60 }
+  },
+  {
+    "name": "White Forest Pastry",
+    "category": "Pastry",
+    "flavour": "Chocolate",
+    "price": { "piece": 60 }
+  },
+
+  {
+    "name": "Jar Cake",
+    "category": "Dessert",
+    "flavour": "Chocolate",
+    "price": { "piece": 150 }
+  },
+  {
+    "name": "Tres Leches",
+    "category": "Dessert",
+    "flavour": "Classic",
+    "price": { "piece": 250 }
+  },
+  {
+    "name": "Choco Truffle Hand Cake",
+    "category": "Dessert",
+    "flavour": "Chocolate",
+    "price": { "piece": 120 }
+  },
+  {
+    "name": "Red Velvet Hand Cake",
+    "category": "Dessert",
+    "flavour": "Berry",
+    "price": { "piece": 140 }
+  },
+  {
+    "name": "Mousse Cup",
+    "category": "Dessert",
+    "flavour": "Chocolate",
+    "price": { "piece": 60 }
+  },
+  {
+    "name": "Brownie",
+    "category": "Dessert",
+    "flavour": "Chocolate",
+    "price": { "piece": 80 }
+  },
+  {
+    "name": "Donuts",
+    "category": "Dessert",
+    "flavour": "Classic",
+    "price": { "piece": 100 }
+  },
+  {
+    "name": "Cup Cake",
+    "category": "Dessert",
+    "flavour": "Classic",
+    "price": { "piece": 40 }
+  },
+  {
+    "name": "Mini Cake (Dark / White Vancho)",
+    "category": "Dessert",
+    "flavour": "Classic",
+    "price": { "piece": 250 }
+  },
+  {
+    "name": "Cake Pops",
+    "category": "Dessert",
+    "flavour": "Chocolate",
+    "price": { "piece": 45 }
+  },
+  {
+    "name": "Cake Sickles",
+    "category": "Dessert",
+    "flavour": "Chocolate",
+    "price": { "piece": 90 }
+  },
+  {
+    "name": "Tart",
+    "category": "Dessert",
+    "flavour": "Classic",
+    "price": { "piece": 40 }
+  },
+  {
+    "name": "Rainbow Shots",
+    "category": "Dessert",
+    "flavour": "Special",
+    "price": { "piece": 150 }
+  },
+
+  
+  {
+    "name": "Australian Milky",
+    "category": "Premium",
+    "flavour": "Chocolate",
+    "price": { "half": 550, "full": 1000 }
+  },
+  {
+    "name": "Royal Truffle",
+    "category": "Premium",
+    "flavour": "Chocolate",
+    "price": { "half": 550, "full": 1000 }
+  },
+  {
+    "name": "Fudge and Nut",
+    "category": "Premium",
+    "flavour": "Nut",
+    "price": { "full": 900 }
+  },
+  {
+    "name": "Lotus Biscoff Cake",
+    "category": "Premium",
+    "flavour": "Classic",
+    "price": { "full": 1200 }
+  },
+  {
+    "name": "Rainbow Cake",
+    "category": "Premium",
+    "flavour": "Classic",
+    "price": { "full": 900 }
+  },
+  {
+    "name": "Nutty Nutella",
+    "category": "Premium",
+    "flavour": "Chocolate",
+    "price": { "full": 1200 }
+  },
+  {
+    "name": "Kit Kat Cake",
+    "category": "Premium",
+    "flavour": "Chocolate",
+    "price": { "full": 1200 }
+  },
+  {
+    "name": "Death By Chocolate",
+    "category": "Premium",
+    "flavour": "Chocolate",
+    "price": { "half": 480, "full": 950 }
+  },
+  {
+    "name": "Cheese Cake",
+    "category": "Premium",
+    "flavour": "Classic",
+    "price": { "full": 1200 }
+  },
+  {
+    "name": "Tender Coconut Cake",
+    "category": "Premium",
+    "flavour": "Classic",
+    "price": { "full": 1000 }
+  },
+  {
+    "name": "Full Chocolate Cake",
+    "category": "Premium",
+    "flavour": "Chocolate",
+    "price": { "half": 500, "full": 900 }
+  },
+  {
+    "name": "Mango Galaxy",
+    "category": "Premium",
+    "flavour": "Fruit",
+    "price": { "half": 500, "full": 900 }
+  },
+  {
+    "name": "Praline Red",
+    "category": "Premium",
+    "flavour": "Berry",
+    "price": { "half": 550, "full": 1000 }
+  },
+  {
+    "name": "Ferrero Rocher Cake",
+    "category": "Premium",
+    "flavour": "Chocolate",
+    "price": { "full": 1400 }
+  },
+  {
+    "name": "Opera Cake",
+    "category": "Premium",
+    "flavour": "Chocolate",
+    "price": { "half": 500, "full": 1000 }
+  },
+  {
+    "name": "Gyaan Chocolate",
+    "category": "Premium",
+    "flavour": "Chocolate",
+    "price": { "full": 1200 }
+  },
+  {
+    "name": "Honey Nut",
+    "category": "Premium",
+    "flavour": "Nut",
+    "price": { "half": 550, "full": 1000 }
+  },
+  {
+    "name": "Royal Noor",
+    "category": "Premium",
+    "flavour": "Classic",
+    "price": { "half": 550, "full": 1000 }
+  },
+
+  
+  {
+    "name": "Mango Delight",
+    "category": "Fruit",
+    "flavour": "Fruit",
+    "price": { "half": 450, "full": 800 }
+  },
+  {
+    "name": "Strawberry Delight",
+    "category": "Fruit",
+    "flavour": "Berry",
+    "price": { "half": 450, "full": 800 }
+  },
+  {
+    "name": "Pistachio",
+    "category": "Fruit",
+    "flavour": "Nut",
+    "price": { "half": 450, "full": 800 }
+  },
+  {
+    "name": "Pineapple Vancho",
+    "category": "Fruit",
+    "flavour": "Fruit",
+    "price": { "half": 450, "full": 800 }
+  },
+  {
+    "name": "Mango Cake",
+    "category": "Fruit",
+    "flavour": "Fruit",
+    "price": { "half": 400, "full": 700 }
+  },
+  {
+    "name": "Strawberry Cake",
+    "category": "Fruit",
+    "flavour": "Berry",
+    "price": { "half": 400, "full": 700 }
+  },
+  {
+    "name": "Blueberry Cake",
+    "category": "Fruit",
+    "flavour": "Berry",
+    "price": { "half": 400, "full": 700 }
+  },
+  {
+    "name": "Pineapple Cake",
+    "category": "Fruit",
+    "flavour": "Fruit",
+    "price": { "half": 400, "full": 700 }
+  },
+  {
+    "name": "Fresh Fruit Cake",
+    "category": "Fruit",
+    "flavour": "Fruit",
+    "price": { "half": 700, "full": 1100 }
+  },
+  {
+    "name": "Kiwi Cake",
+    "category": "Fruit",
+    "flavour": "Fruit",
+    "price": { "half": 400, "full": 700 }
+  },
+  {
+    "name": "Mixed Fruit Cake",
+    "category": "Fruit",
+    "flavour": "Fruit",
+    "price": { "half": 550, "full": 1100 }
+  },
+  {
+    "name": "Black Current Cake",
+    "category": "Fruit",
+    "flavour": "Berry",
+    "price": { "half": 400, "full": 700 }
+  },
+  {
+    "name": "Jack Fruit Cake",
+    "category": "Fruit",
+    "flavour": "Fruit",
+    "price": { "half": 550, "full": 1000 }
+  }
+
+
+
+
+  
+]
